@@ -1,0 +1,80 @@
+/* the styles for the elements */
+
+a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/*display flex for main is in main.css*/
+
+nav {
+    flex-basis: 100% ;
+	 padding: 1.5625em; 
+}
+nav{
+	margin-top: 2em;
+    margin-bottom: 3em;
+}
+nav ul {
+    line-height: 1.5;
+	list-style: none;
+    margin: 0;
+	
+}
+nav ul li{
+	max-width: 50%;
+    margin: 1em auto;
+	border: 2px solid black;
+    border-radius: 20px;
+    padding: 1em;
+	background-color: blue;
+    color: white;
+}
+
+nav ul li:hover {
+    background-color: navy;
+}
+
+nav a:link, nav a:visited { 
+    color: #fff; /*official WITC blue, Gold - #F59C25*/
+}
+nav a:hover, nav a:focus {
+    color: rgb(174, 160, 228);
+}
+
+/* media queries */
+@media only screen and (max-width: 479px) {
+    nav ul li{
+        width: 95%;
+    }
+    header h1 {
+		font-size: 180%;
+	}
+	header h2 {
+		font-size: 150%;
+	}
+   
+}
+
+	/* #nav_menu {
+		display: none;
+	}
+    
+    change background and decrease padding 
+    .slicknav_menu {
+        background: steelblue !important;
+	    padding: 3px !important;
+    }
+
+    #mobile_menu {
+		display: block;
+	}
+    #mobile_menu ul {
+        background-color: steelblue;
+    }
+    #mobile_menu a {
+        background-color: steelblue;
+    }
+    #mobile_menu a:hover, #mobile_menu a:focus {
+        color: lightsteelblue;
+    }*/
